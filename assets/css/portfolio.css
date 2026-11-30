@@ -1,0 +1,54 @@
+.portfolio .portfolio-filter {
+  border: 0;
+  padding: 8px 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.portfolio .portfolio-filter:disabled {
+  cursor: wait;
+  opacity: 0.45;
+}
+
+.portfolio .portfolio-filter:focus-visible,
+.portfolio .portfolio-content a:focus-visible {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 4px;
+}
+
+.portfolio .portfolio-status {
+  padding: 36px 16px;
+  text-align: center;
+}
+
+.portfolio .portfolio-content img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+}
+
+.portfolio .portfolio-content:focus-within .portfolio-info {
+  opacity: 1;
+}
+
+.portfolio .portfolio-info {
+  pointer-events: none;
+}
+
+.portfolio .portfolio-info a {
+  pointer-events: auto;
+}
+
+.portfolio .portfolio-content .portfolio-info p {
+  padding: 0 16px;
+  overflow-wrap: anywhere;
+}
+
+@media (hover: none) {
+  .portfolio .portfolio-content .portfolio-info {
+    opacity: 1;
+  }
+}
